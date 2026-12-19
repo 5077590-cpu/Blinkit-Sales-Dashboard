@@ -1,0 +1,89 @@
+# Blinkit Sales Dashboard | Python, MySQL & Power BI
+
+## Project Overview
+This project focuses on analyzing Blinkit grocery sales data using Python, MySQL, and Power BI. The objective is to clean the dataset, perform SQL analysis, calculate important business KPIs, and build an interactive dashboard.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- MySQL
+- Power BI
+- Jupyter Notebook
+
+## Project Workflow
+1. Imported the original CSV dataset.
+2. Explored and understood the data using Python.
+3. Handled missing item weight values using median imputation.
+4. Checked and removed duplicate records.
+5. Performed data analysis using SQL queries.
+6. Loaded the cleaned dataset into MySQL.
+7. Connected MySQL with Power BI.
+8. Created an interactive sales dashboard.
+
+## Dataset Information
+The dataset contains 8,523 records and 8 columns:
+
+- Item Content Key
+- Item Identifier
+- Item Key
+- Outlet Key
+- Item Visibility
+- Item Weight
+- Sales
+- Rating
+
+## Key Performance Indicators
+| KPI | Result |
+|---|---:|
+| Total Records | 8,523 |
+| Total Sales | ₹12,01,681.49 |
+| Average Sales | ₹140.99 |
+| Average Rating | 3.97 |
+
+## Dashboard Features
+- Total Sales
+- Average Sales
+- Average Rating
+- Total Records
+- Sales by Outlet
+- Top-selling Items
+- Sales Distribution
+- Rating Analysis
+- Interactive Filters
+
+## Project Structure
+```text
+Blinkit-Sales-Dashboard/
+│
+├── data/
+│   └── cleaned_blinkit_data.csv
+│
+├── sql/
+│   └── blinkit_analysis.sql
+│
+├── python/
+│   └── data_cleaning.ipynb
+│
+├── powerbi/
+│   └── Blinkit_Sales_Dashboard.pbix
+│
+├── images/
+│   └── blinkit_dashboard.png
+│
+├── README.md
+└── requirements.txt
+```
+
+## Learning Outcomes
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL queries and aggregations
+- Python and MySQL integration
+- Power BI dashboard development
+- Data visualization and business analysis
+
+## Author
+Created as a Data Analytics Portfolio Project.
